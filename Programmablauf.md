@@ -1,0 +1,5 @@
+Diagramm erstellt
+Ausgangssituation beschrieben
+Planablauf
+Sortieralgorithmus
+Erstes kleines Programm beschrieben
